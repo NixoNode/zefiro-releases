@@ -15,7 +15,7 @@ radar della Protezione Civile e allerte ufficiali, in un'app Android pensata per
 </p>
 
 ## Scarica
-1. Apri la sezione **[Releases](../../releases/latest)** e scarica il file `ZefiroWeather-v….apk`.
+1. **[Scarica Zefiro.apk](https://github.com/NixoNode/zefiro-releases/releases/latest/download/Zefiro.apk)**: è sempre l'ultima versione (le note e le versioni precedenti sono nella sezione [Releases](../../releases)).
 2. Aprilo dal telefono. Android chiederà di consentire l'installazione da quella app (browser o Telegram): è normale
    per le app che non vengono dallo store.
 3. Gli aggiornamenti si installano **sopra** la versione precedente, senza perdere località e impostazioni. L'app ti
@@ -51,5 +51,5 @@ Discussione e suggerimenti: [t.me/NixoNodeLabs](https://t.me/NixoNodeLabs) · Te
 ## English
 **Zefiro Weather** is an Android weather app that compares several forecast models, shows the Italian Civil
 Protection radar and official alerts, and explains the data in plain language. This is a test build (0.x): download
-the APK from [Releases](../../releases/latest), allow installing from that source, and the app will notify you of
+the APK from [here](https://github.com/NixoNode/zefiro-releases/releases/latest/download/Zefiro.apk), allow installing from that source, and the app will notify you of
 new versions. No accounts, ads or analytics; the developer receives no data. Android 8.0+.
