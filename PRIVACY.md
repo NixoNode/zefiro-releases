@@ -1,13 +1,14 @@
 # Informativa sulla privacy di Zefiro Weather
 
-Ultimo aggiornamento: 20 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
+Ultimo aggiornamento: 21 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
 Contatto: technicallynixo@gmail.com
 
 Questo testo vale per l'edizione pubblica dell'app. È lo stesso che si legge in Impostazioni → Privacy.
 Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
 
 ## In breve
-- Nessun account, nessuna pubblicità, nessuno strumento di analisi o di segnalazione automatica degli errori.
+- Nessun account, nessuna pubblicità, nessuno strumento di analisi. Nessun invio automatico degli errori: se lo
+  consenti, l'app salva i rapporti sui problemi e un diario tecnico di 7 giorni solo sul telefono, e li mandi tu, se vuoi (vedi sotto).
 - La posizione resta sul telefono. Verso i servizi meteo parte solo una versione approssimata (circa 1 km).
 - Le località salvate, le impostazioni e le previsioni conservate per la verifica restano sul telefono.
   Disinstallando l'app si cancellano.
@@ -37,6 +38,20 @@ Località salvate, impostazioni, ultime previsioni (per usarle senza rete), copi
 60 giorni (serve a confrontarle con le misure) e piccole copie temporanee di mappe e file delle stazioni.
 Sono nell'archivio privato dell'app. Il backup automatico di Android può includerli.
 
+## Rapporti sui problemi
+Alla prima apertura l'app chiede se può salvare sul telefono un breve rapporto quando si chiude per un errore. Se
+rispondi di sì, il rapporto contiene: versione dell'app, modello e versione di Android, lingua, l'errore tecnico e lo
+stato delle fonti meteo (errori e orari). Non contiene posizione, località né nomi: indirizzi con parametri e
+coordinate vengono tolti. **Non parte mai nulla da solo**: all'apertura successiva puoi vedere cosa contiene e
+scegliere se mandarlo (per esempio su Telegram a @NixoNode, o per mail), eliminarlo o rimandare. Si tengono gli ultimi
+tre rapporti; si possono spegnere in Impostazioni e si cancellano con l'app.
+
+Con lo stesso consenso l'app tiene anche un **diario tecnico**: brevi righe con l'ora su avvio dell'app, disegno dei
+widget (tipo, misura e versione), aggiornamenti in background, notifiche ed errori delle fonti meteo. Non contiene
+posizione, località né nomi (stessa pulizia dei rapporti). Resta solo sul telefono, al massimo 7 giorni e 200 kB: le righe
+più vecchie si cancellano da sole, e tutto il diario si cancella spegnendo i rapporti. In Impostazioni, "Diario tecnico"
+mostra cosa contiene; con "Invia" lo mandi tu come file di testo, a chi scegli.
+
 ## Notifiche
 Le notifiche (pioggia in arrivo, riepilogo del mattino) si preparano sul telefono. Si attivano solo da
 Impostazioni e si possono spegnere in qualsiasi momento.
@@ -55,7 +70,7 @@ cambia.
 ---
 
 # English summary
-No accounts, ads, analytics or crash reporting. Only approximate location is requested, and only if you choose
+No accounts, ads or analytics; nothing is sent automatically. If you allow it, the app saves a short problem report on the phone after a crash (app/phone versions, technical error, source status; no location) and a technical log of the last 7 days (app start, widgets, background updates, source errors; no location, at most 200 kB) and you decide whether to send it. Only approximate location is requested, and only if you choose
 "Use my location"; coordinates are rounded to two decimals (about 1 km) before being sent to Open-Meteo.com and
 MET Norway. Radar and map tiles reveal the area you view to the Italian Civil Protection (radar) and OpenFreeMap.
 The tester build also asks GitHub for the latest published version (no location sent; can be turned off in Settings).
