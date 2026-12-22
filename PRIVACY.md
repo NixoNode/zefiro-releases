@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Zefiro Weather
 
-Ultimo aggiornamento: 21 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
+Ultimo aggiornamento: 22 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
 Contatto: technicallynixo@gmail.com
 
 Questo testo vale per l'edizione pubblica dell'app. È lo stesso che si legge in Impostazioni → Privacy.
@@ -28,7 +28,7 @@ Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
 | ARPAV | Nessuna posizione: scarica i bollettini pubblici | Bollettini e valanghe del Veneto |
 | OpenFreeMap | L'area di mappa che guardi | Mappa del radar |
 | Meteostat (data.meteostat.net) | Il codice della stazione di riferimento, non la tua posizione | Verifica delle previsioni |
-| GitHub (api.github.com) | Nessuna posizione: chiede qual è l'ultima versione pubblicata | Avviso di nuova versione, **solo nella versione per tester** (si spegne in Impostazioni) |
+| GitHub (api.github.com e, solo se tocchi "Aggiorna", il download del file) | Nessuna posizione: chiede qual è l'ultima versione pubblicata | Avviso di nuova versione e aggiornamento, **solo nella versione per tester** (si spegne in Impostazioni) |
 
 Ogni servizio vede l'indirizzo IP del telefono, come qualsiasi sito, e ha una propria informativa. L'app non
 ne conserva i registri, e lo sviluppatore non riceve alcun dato.
@@ -73,6 +73,6 @@ cambia.
 No accounts, ads or analytics; nothing is sent automatically. If you allow it, the app saves a short problem report on the phone after a crash (app/phone versions, technical error, source status; no location) and a technical log of the last 7 days (app start, widgets, background updates, source errors; no location, at most 200 kB) and you decide whether to send it. Only approximate location is requested, and only if you choose
 "Use my location"; coordinates are rounded to two decimals (about 1 km) before being sent to Open-Meteo.com and
 MET Norway. Radar and map tiles reveal the area you view to the Italian Civil Protection (radar) and OpenFreeMap.
-The tester build also asks GitHub for the latest published version (no location sent; can be turned off in Settings).
+The tester build also asks GitHub for the latest published version and, if you tap "Update", downloads it (no location sent; can be turned off in Settings).
 Saved places, settings and the 60-day copy of forecasts used for the station check stay on the phone. The developer
 receives no data. Contact: technicallynixo@gmail.com.
