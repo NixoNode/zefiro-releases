@@ -1,7 +1,7 @@
 # Informativa sulla privacy di Zefiro Weather
 
 Ultimo aggiornamento: 22 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
-Contatto: technicallynixo@gmail.com
+Contatto: nixonode@gmail.com
 
 Questo testo vale per l'edizione pubblica dell'app. È lo stesso che si legge in Impostazioni → Privacy.
 Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
@@ -24,7 +24,7 @@ Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
 |---|---|---|
 | Open-Meteo.com | Coordinate arrotondate; testo cercato quando cerchi una località | Previsioni dei modelli, ricerca delle località |
 | MET Norway (api.met.no) | Coordinate arrotondate | Seconda fonte di previsione |
-| Protezione Civile (radar e allerte, GitHub) | Il riquadro di mappa e l'orario richiesti; per le allerte nessuna posizione | Radar e allerte ufficiali |
+| Protezione Civile (radar e allerte, GitHub) | Il riquadro di mappa e l'orario richiesti; per la pioggia dei prossimi minuti, la fascia d'Italia attorno alla località (circa 400 km), anche in background una volta all'ora se accendi l'avviso di pioggia; per le allerte nessuna posizione | Radar e allerte ufficiali |
 | ARPAV | Nessuna posizione: scarica i bollettini pubblici | Bollettini e valanghe del Veneto |
 | OpenFreeMap | L'area di mappa che guardi | Mappa del radar |
 | Meteostat (data.meteostat.net) | Il codice della stazione di riferimento, non la tua posizione | Verifica delle previsioni |
@@ -61,7 +61,7 @@ L'app non è pensata per raccogliere dati dei minori e non raccoglie dati person
 
 ## Diritti e contatti
 Lo sviluppatore non conserva dati personali sugli utenti, quindi non ci sono dati da chiedere o cancellare presso
-di lui. Per domande scrivi a technicallynixo@gmail.com. Aggiornamenti dell'app e novità: https://t.me/NixoNodeHub.
+di lui. Per domande scrivi a nixonode@gmail.com. Aggiornamenti dell'app e novità: https://t.me/NixoNodeHub.
 
 ## Modifiche
 Se cambia ciò che l'app invia o conserva, questa informativa viene aggiornata prima del rilascio e la data in alto
@@ -75,4 +75,4 @@ No accounts, ads or analytics; nothing is sent automatically. If you allow it, t
 MET Norway. Radar and map tiles reveal the area you view to the Italian Civil Protection (radar) and OpenFreeMap.
 The tester build also asks GitHub for the latest published version and, if you tap "Update", downloads it (no location sent; can be turned off in Settings).
 Saved places, settings and the 60-day copy of forecasts used for the station check stay on the phone. The developer
-receives no data. Contact: technicallynixo@gmail.com.
+receives no data. Contact: nixonode@gmail.com.
