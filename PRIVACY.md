@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Zefiro Weather
 
-Ultimo aggiornamento: 22 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
+Ultimo aggiornamento: 24 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
 Contatto: nixonode@gmail.com
 
 Questo testo vale per l'edizione pubblica dell'app. È lo stesso che si legge in Impostazioni → Privacy.
@@ -22,9 +22,9 @@ Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
 ## Con chi parla l'app
 | Servizio | Che cosa riceve | Perché |
 |---|---|---|
-| Open-Meteo.com | Coordinate arrotondate; testo cercato quando cerchi una località | Previsioni dei modelli, ricerca delle località |
+| Open-Meteo.com | Coordinate arrotondate; testo cercato quando cerchi una località | Previsioni dei modelli, qualità dell'aria e pollini (dati Copernicus), ricerca delle località |
 | MET Norway (api.met.no) | Coordinate arrotondate | Seconda fonte di previsione |
-| Protezione Civile (radar e allerte, GitHub) | Il riquadro di mappa e l'orario richiesti; per la pioggia dei prossimi minuti, la fascia d'Italia attorno alla località (circa 400 km), anche in background una volta all'ora se accendi l'avviso di pioggia; per le allerte nessuna posizione | Radar e allerte ufficiali |
+| Protezione Civile (radar e allerte, GitHub) | Il riquadro di mappa e l'orario richiesti; per la pioggia dei prossimi minuti, la fascia d'Italia attorno alla località (circa 400 km), anche in background una volta all'ora se accendi l'avviso di pioggia; per le allerte nessuna posizione, anche in background ogni due ore se accendi il loro avviso | Radar e allerte ufficiali |
 | ARPAV | Nessuna posizione: scarica i bollettini pubblici | Bollettini e valanghe del Veneto |
 | OpenFreeMap | L'area di mappa che guardi | Mappa del radar |
 | Meteostat (data.meteostat.net) | Il codice della stazione di riferimento, non la tua posizione | Verifica delle previsioni |
@@ -53,7 +53,7 @@ più vecchie si cancellano da sole, e tutto il diario si cancella spegnendo i ra
 mostra cosa contiene; con "Invia" lo mandi tu come file di testo, a chi scegli.
 
 ## Notifiche
-Le notifiche (pioggia in arrivo, riepilogo del mattino) si preparano sul telefono. Si attivano solo da
+Le notifiche (pioggia in arrivo, allerte della Protezione Civile, riepilogo del mattino) si preparano sul telefono. Si attivano solo da
 Impostazioni e si possono spegnere in qualsiasi momento.
 
 ## Minori
