@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Zefiro Weather
 
-Ultimo aggiornamento: 24 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
+Ultimo aggiornamento: 29 dicembre 2026 · Responsabile: NixoNode (sviluppatore indipendente) ·
 Contatto: nixonode@gmail.com
 
 Questo testo vale per l'edizione pubblica dell'app. È lo stesso che si legge in Impostazioni → Privacy.
@@ -23,19 +23,22 @@ Non è un parere legale: va riletto prima della pubblicazione sul Play Store.
 | Servizio | Che cosa riceve | Perché |
 |---|---|---|
 | Open-Meteo.com | Coordinate arrotondate; testo cercato quando cerchi una località | Previsioni dei modelli, qualità dell'aria e pollini (dati Copernicus), ricerca delle località |
-| MET Norway (api.met.no) | Coordinate arrotondate | Seconda fonte di previsione |
+| MET Norway (api.met.no) | Coordinate arrotondate; nome e versione dell'app, contatto dello sviluppatore | Seconda fonte di previsione, solo mentre usi l'app |
 | Protezione Civile (radar e allerte, GitHub) | Il riquadro di mappa e l'orario richiesti; per la pioggia dei prossimi minuti, la fascia d'Italia attorno alla località (circa 400 km), anche in background una volta all'ora se accendi l'avviso di pioggia; per le allerte nessuna posizione, anche in background ogni due ore se accendi il loro avviso | Radar e allerte ufficiali |
 | ARPAV | Nessuna posizione: scarica i bollettini pubblici | Bollettini e valanghe del Veneto |
 | OpenFreeMap | L'area di mappa che guardi | Mappa del radar |
 | Meteostat (data.meteostat.net) | Il codice della stazione di riferimento, non la tua posizione | Verifica delle previsioni |
 | GitHub (api.github.com e, solo se tocchi "Aggiorna", il download del file) | Nessuna posizione: chiede qual è l'ultima versione pubblicata | Avviso di nuova versione e aggiornamento, **solo nella versione per tester** (si spegne in Impostazioni) |
+| Google Play Store (già presente sul telefono) | Nessuna posizione: versione di Zefiro e dati tecnici del dispositivo, usati da Google per dire se c'è un aggiornamento | Avviso di nuova versione, **solo nella versione del Play Store** (si spegne in Impostazioni) |
 
-Ogni servizio vede l'indirizzo IP del telefono, come qualsiasi sito, e ha una propria informativa. L'app non
+Ogni servizio vede l'indirizzo IP del telefono, come qualsiasi sito, e ha una propria informativa. Open-Meteo dichiara di
+conservare per 90 giorni i registri tecnici, che possono contenere le coordinate arrotondate. Anche MET Norway registra l'indirizzo IP e le
+coordinate arrotondate delle richieste. L'app non
 ne conserva i registri, e lo sviluppatore non riceve alcun dato.
 
 ## Dati conservati sul telefono
 Località salvate, impostazioni, ultime previsioni (per usarle senza rete), copia delle previsioni dei modelli per
-60 giorni (serve a confrontarle con le misure) e piccole copie temporanee di mappe e file delle stazioni.
+60 giorni (serve a confrontarle con le misure) e piccole copie temporanee di mappe, file delle stazioni e risposte dei servizi meteo (previsioni dei modelli, aria, massima di ieri).
 Sono nell'archivio privato dell'app. Il backup automatico di Android può includerli.
 
 ## Rapporti sui problemi
@@ -74,5 +77,6 @@ No accounts, ads or analytics; nothing is sent automatically. If you allow it, t
 "Use my location"; coordinates are rounded to two decimals (about 1 km) before being sent to Open-Meteo.com and
 MET Norway. Radar and map tiles reveal the area you view to the Italian Civil Protection (radar) and OpenFreeMap.
 The tester build also asks GitHub for the latest published version and, if you tap "Update", downloads it (no location sent; can be turned off in Settings).
+The Play Store version asks the phone's Play Store whether an update exists: Google receives the app version and technical device data (no location; can be turned off in Settings).
 Saved places, settings and the 60-day copy of forecasts used for the station check stay on the phone. The developer
 receives no data. Contact: nixonode@gmail.com.
